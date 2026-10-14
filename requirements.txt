@@ -3,6 +3,7 @@ required dependencies:
 2.subprocess
 3.plataform
 4.shutil
+5.nmap
 
 warning: a virtual enviroment is needed
 
